@@ -6,6 +6,7 @@ This section is for community-submitted posts merged through pull requests.
 
 ## Blog Posts
 
+- [A browser readiness check that leaves a paused browser paused](/blog/posts/2026-12-15-browser-readiness-without-resume.md)
 - [Welcome to the Community Blog](/blog/posts/2026-06-24-community-welcome.md)
 
 ## Submit a Blog Post
